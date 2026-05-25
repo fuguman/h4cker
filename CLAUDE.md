@@ -32,14 +32,24 @@ Content is organized by security domain, not by technology. Each top-level direc
 
 | Directory | Contents |
 |-----------|----------|
-| `ai_research/` | AI/ML security — LLMs, prompt injection, RAG, fine-tuning, red teaming (19 subdirectories) |
-| `programming_and_scripting_for_cybersecurity/` | Reusable Python/Bash scripts: ARP poisoning, Scapy crafting, log parsing, post-exploitation |
+| `ai_research/` | AI/ML security — LLMs, prompt injection, RAG, fine-tuning, red teaming (17 subdirectories) |
+| `programming_and_scripting_for_cybersecurity/` | Python/Bash scripts organized by topic: exploitation, log parsing, post-exploitation, recon — each subdirectory contains scripts and guides |
 | `web_application_testing/` | Web security tools and techniques |
 | `exploit_development/` | Exploit dev resources and examples |
 | `dfir/` | Digital Forensics and Incident Response |
 | `build_your_own_lab/` | Ansible/Terraform/WebSploit lab setup |
 | `capture_the_flag/` | CTF challenges and resources |
 | `cheat_sheets/` | Quick-reference sheets (AI, Linux) |
+| `reverse_engineering/` | Reverse engineering techniques and tools |
+| `threat_hunting/` | Threat hunting methodologies |
+| `cloud_resources/` | Cloud security (AWS, Azure, GCP) |
+| `mobile_security/` | Mobile application security |
+| `iot_hacking/` | IoT and embedded device security |
+| `osint/` | Open-source intelligence tools and techniques |
+| `recon/` | Reconnaissance tools and techniques |
+| `post_exploitation/` | Post-exploitation frameworks and payloads |
+| `devsecops/` | DevSecOps practices and pipelines |
+| `docker-and-k8s-security/` | Container and Kubernetes security |
 
 ### Large Reference Files
 
